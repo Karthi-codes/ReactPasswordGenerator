@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0f172a;
+}
+
+.container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #111827);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container > div {
+  width: 100%;
+  max-width: 500px;
+}
+
+.container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #ffffff;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.box {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding: 35px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+#input {
+  width: 100%;
+  height: 55px;
+  padding: 15px;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  font-size: 18px;
+  background: #1e293b;
+  color: white;
+  border: 2px solid transparent;
+  transition: 0.3s;
+}
+
+#input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 10px #38bdf8;
+}
+
+#input::placeholder {
+  color: #cbd5e1;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+input[type='checkbox'] {
+  width: 20px;
+  height: 20px;
+  accent-color: #38bdf8;
+  cursor: pointer;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  font-size: 22px;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(to right, #06b6d4, #3b82f6);
+  color: white;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(59, 130, 246, 0.4);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+p {
+  margin-top: 35px;
+  text-align: center;
+  font-size: 24px;
+  color: #f8fafc;
+  font-weight: 500;
+  word-break: break-all;
+  padding: 10px;
+}
+
+.password-box {
+  margin-top: 20px;
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 10px;
+  padding-bottom: 50px;
+  border: 1px solid #334155;
+}
+
+.copybtn{
+  text-align: center;
+  margin-top: 25px;
+}
+
+@media screen and (max-width: 600px) {
+  .container h1 {
+    font-size: 30px;
+  }
+
+  .box {
+    padding: 25px;
+  }
+
+  button {
+    font-size: 18px;
+  }
+
+  p {
+    font-size: 20px;
+  }
+}
